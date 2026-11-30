@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>關玉佩｜個人介紹</title>
+<meta name="description" content="關玉佩，龍華科技大學學生，具電腦丙級證照與門市服務、航運代理實務經驗。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#F2F5F6; --surface:#FFFFFF; --ink:#16303F; --muted:#5A6F7B;
+  --line:#C9D5DB; --accent:#F2C230; --sea:#1F6F80;
+  --serif:"Noto Serif TC","Songti TC","PMingLiU",serif;
+  --sans:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;
+}
+@media (prefers-color-scheme:dark){
+  :root{--bg:#0F1E27; --surface:#162A36; --ink:#E8EFF2; --muted:#9DB1BC; --line:#2B4352; --sea:#5CB5C6;}
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.8;font-size:17px}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.wrap{max-width:880px;margin:0 auto;padding:0 24px}
+
+nav{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--line);z-index:5}
+nav .wrap{display:flex;gap:24px;padding-top:14px;padding-bottom:14px;overflow-x:auto;font-size:15px}
+nav a{text-decoration:none;color:var(--muted);white-space:nowrap}
+nav a:hover{color:var(--ink)}
+
+/* Hero: a freight tag */
+.hero{padding:72px 0 56px}
+.tag{background:var(--surface);border:2px solid var(--ink);border-radius:6px;position:relative;display:grid;grid-template-columns:1fr;overflow:hidden}
+.tag::before{content:"";display:block;height:14px;background:repeating-linear-gradient(-45deg,var(--accent) 0 14px,var(--ink) 14px 28px)}
+.tag-main{padding:32px 32px 28px}
+.tag h1{font-family:var(--serif);font-weight:900;font-size:clamp(3.2rem,12vw,6rem);line-height:1.05;margin:0 0 8px;letter-spacing:.08em}
+.tag p.lead{margin:0;font-size:1.15rem;color:var(--muted);max-width:30em}
+.fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));border-top:2px solid var(--ink)}
+.field{padding:14px 32px;border-bottom:1px solid var(--line)}
+.field dt{font-size:.8rem;color:var(--muted)}
+.field dd{margin:0;font-weight:700}
+
+section{padding:48px 0;border-top:1px solid var(--line)}
+h2{font-family:var(--serif);font-weight:900;font-size:1.9rem;margin:0 0 20px;letter-spacing:.05em}
+p{margin:0 0 1em;max-width:36em}
+
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin:0;padding:0;list-style:none}
+.skills li{background:var(--surface);border-left:6px solid var(--sea);padding:16px 20px}
+.skills strong{display:block;font-size:1.1rem}
+.skills span{color:var(--muted);font-size:.95rem}
+
+.timeline{border-left:3px solid var(--ink);padding-left:24px;margin-left:6px}
+.timeline article{position:relative;margin-bottom:32px}
+.timeline article::before{content:"";position:absolute;left:-34px;top:10px;width:14px;height:14px;background:var(--accent);border:3px solid var(--ink);border-radius:50%}
+.timeline h3{margin:0;font-size:1.2rem}
+.timeline .where{color:var(--muted);margin:0 0 8px}
+.timeline ul{margin:0;padding-left:1.2em}
+
+.contact a{display:inline-block;margin:0 12px 12px 0;padding:10px 20px;background:var(--ink);color:var(--bg);text-decoration:none;border-radius:4px;font-weight:700}
+.contact a:hover{background:var(--sea);color:#fff}
+footer{padding:32px 0 48px;color:var(--muted);font-size:.9rem;border-top:1px solid var(--line)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<nav aria-label="主選單">
+  <div class="wrap">
+    <a href="#about">關於我</a>
+    <a href="#education">學歷</a>
+    <a href="#skills">證照與能力</a>
+    <a href="#experience">工作經歷</a>
+    <a href="#contact">聯絡我</a>
+  </div>
+</nav>
+
+<main class="wrap">
+  <header class="hero">
+    <div class="tag">
+      <div class="tag-main">
+        <h1>關玉佩</h1>
+        <p class="lead">你好，我是玉佩。擁有門市服務與航運代理的實務經驗，喜歡把細節做對、把人服務好。</p>
+      </div>
+      <dl class="fields" style="margin:0">
+        <div class="field"><dt>學校</dt><dd>龍華科技大學</dd></div>
+        <div class="field"><dt>年齡</dt><dd>21 歲</dd></div>
+        <div class="field"><dt>目前職務</dt><dd>遠雄自貿港｜航代部</dd></div>
+      </dl>
+    </div>
+  </header>
+
+  <section id="about">
+    <h2>關於我</h2>
+    <p>我是龍華科技大學的學生，今年 21 歲。從門市服務累積了與人溝通、處理突發狀況的經驗，現在在遠雄自貿港的航代部，接觸航運代理的作業流程。</p>
+    <p>我重視準確與細心，也持續精進英文與電腦技能，希望在物流與服務領域繼續成長。</p>
+  </section>
+
+  <section id="education">
+    <h2>學歷</h2>
+    <p><strong>龍華科技大學</strong><br>在學中</p>
+  </section>
+
+  <section id="skills">
+    <h2>證照與能力</h2>
+    <ul class="skills">
+      <li><strong>電腦丙級</strong><span>具備基本電腦與辦公軟體應用能力</span></li>
+      <li><strong>英文第 4 級</strong><span>能進行基本英文溝通與文件閱讀</span></li>
+      <li><strong>門市服務</strong><span>顧客接待、問題處理、團隊協作</span></li>
+      <li><strong>航運代理作業</strong><span>在航代部學習貨運與文件作業流程</span></li>
+    </ul>
+  </section>
+
+  <section id="experience">
+    <h2>工作經歷</h2>
+    <div class="timeline">
+      <article>
+        <h3>航代部</h3>
+        <p class="where">遠雄自貿港</p>
+        <ul>
+          <li>參與航運代理相關作業</li>
+          <li>處理文件並與各單位協調</li>
+        </ul>
+      </article>
+      <article>
+        <h3>門市服務人員</h3>
+        <p class="where">門市</p>
+        <ul>
+          <li>接待顧客並解決問題</li>
+          <li>培養溝通能力與服務熱忱</li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>聯絡我</h2>
+    <p>歡迎與我聯繫，一起交流或合作。</p>
+    <a href="mailto:your-email@example.com">寄送電子郵件</a>
+    <a href="https://github.com/your-username">我的 GitHub</a>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">© 2026 關玉佩</div>
+</footer>
+
+</body>
+</html>
